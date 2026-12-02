@@ -59,7 +59,7 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 hover:text-white transition-colors"
                 >
                   <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
-                  <span>WhatsApp: {RESORT_INFO.whatsappDisplay}</span>
+                  <span>Chat on WhatsApp</span>
                 </a>
               </li>
               <li>
@@ -68,13 +68,13 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 hover:text-white transition-colors"
                 >
                   <Phone className="w-4 h-4 text-blue-400 shrink-0" aria-hidden="true" />
-                  <span>Call: {RESORT_INFO.phoneDisplay}</span>
+                  <span>Front Desk: {RESORT_INFO.phoneDisplay}</span>
                 </a>
               </li>
               <li>
                 <a
                   href={RESORT_INFO.emailHref}
-                  className="inline-flex items-center gap-2.5 hover:text-white transition-colors break-all"
+                  className="inline-flex items-center gap-2.5 hover:text-white transition-colors text-[13px] break-words"
                 >
                   <Mail className="w-4 h-4 text-blue-400 shrink-0" aria-hidden="true" />
                   <span>{RESORT_INFO.email}</span>

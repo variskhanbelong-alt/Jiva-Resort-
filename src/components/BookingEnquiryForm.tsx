@@ -78,7 +78,7 @@ export function BookingEnquiryForm({
           Direct Room Enquiry
         </h2>
         <p className="text-sm text-slate-600 mt-1">
-          Submit your preferred dates and room category. Your enquiry opens directly with our reservation desk on WhatsApp ({RESORT_INFO.whatsappDisplay}). This is an enquiry request, not an instant automated confirmation.
+          Submit your preferred dates and room category. Your enquiry opens directly with our reservation desk on WhatsApp. This is an enquiry request, not an instant automated confirmation.
         </p>
       </div>
 

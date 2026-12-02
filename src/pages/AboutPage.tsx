@@ -24,11 +24,11 @@ export function AboutPage() {
       <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 min-h-[260px]">
+            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] lg:aspect-auto lg:min-h-[340px]">
               <ResilientImage
                 src={RESORT_INFO.panoramaImage}
-                alt="Green rolling hills and highland plateau around Saitsohpen, Sohra, Meghalaya"
-                className="w-full h-full lg:h-full object-cover"
+                alt="Jiva Resort Cherrapunjee hillside cottages, thatched lookout gazebo, and misty Sohra valley mountains"
+                className="w-full h-full object-cover object-center"
               />
             </div>
 

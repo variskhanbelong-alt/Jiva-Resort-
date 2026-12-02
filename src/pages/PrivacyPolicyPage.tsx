@@ -42,7 +42,7 @@ export function PrivacyPolicyPage() {
               <a href={RESORT_INFO.emailHref} className="text-blue-700 underline">
                 {RESORT_INFO.email}
               </a>{' '}
-              or call{' '}
+              or call our Reservation Front Desk landline at{' '}
               <a href={RESORT_INFO.phoneHref} className="text-blue-700 underline">
                 {RESORT_INFO.phoneDisplay}
               </a>

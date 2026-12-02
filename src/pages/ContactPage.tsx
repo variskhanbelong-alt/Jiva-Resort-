@@ -53,7 +53,7 @@ export function ContactPage() {
     <>
       <PageSEO
         title="Contact Us | Jiva Resort Cherrapunjee, Sohra"
-        description="Contact Jiva Resort Cherrapunjee via WhatsApp (+91 6207799112), Phone (+91 9762896575), or Email (support.reservation.desk@gmail.com). Address: Saitsohpen, Sohra, Meghalaya 793108."
+        description="Contact Jiva Resort Cherrapunjee via WhatsApp, Reservation Front Desk landline (+9102269711843), or Email (support.reservation.desk@gmail.com). Address: Saitsohpen, Sohra, Meghalaya 793108."
         keywords="Jiva Resort Cherrapunjee contact number, Jiva Resort Sohra WhatsApp, Saitsohpen Sohra resort address"
       />
 
@@ -95,7 +95,7 @@ export function ContactPage() {
                   <MessageCircle className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
                     <p className="font-semibold text-slate-900">WhatsApp Reservation Desk</p>
-                    <p className="text-slate-600 mt-0.5">{RESORT_INFO.whatsappDisplay}</p>
+                    <p className="text-slate-600 mt-0.5">Message our reservation desk directly on WhatsApp</p>
                     <a
                       href={RESORT_INFO.whatsappHref}
                       target="_blank"
@@ -110,13 +110,13 @@ export function ContactPage() {
                 <div className="pt-4 border-t border-slate-100 flex items-start gap-3">
                   <Phone className="w-5 h-5 text-blue-700 shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="font-semibold text-slate-900">Telephone</p>
+                    <p className="font-semibold text-slate-900">Reservation Front Desk Landline</p>
                     <p className="text-slate-600 mt-0.5">{RESORT_INFO.phoneDisplay}</p>
                     <a
                       href={RESORT_INFO.phoneHref}
                       className="inline-flex items-center justify-center min-h-[40px] px-4 py-1.5 mt-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-semibold"
                     >
-                      Call Reservation Desk
+                      Call Reservation Front Desk
                     </a>
                   </div>
                 </div>

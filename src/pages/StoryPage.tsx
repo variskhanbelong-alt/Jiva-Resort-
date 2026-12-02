@@ -23,11 +23,11 @@ export function StoryPage() {
 
       <section className="py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <div className="rounded-2xl overflow-hidden bg-slate-200 aspect-[16/9]">
+          <div className="rounded-2xl overflow-hidden bg-slate-900 aspect-[16/9]">
             <ResilientImage
-              src={RESORT_INFO.heroImage}
-              alt="Misty highland slopes surrounding Jiva Resort Cherrapunjee"
-              className="w-full h-full object-cover"
+              src={RESORT_INFO.storyImage}
+              alt="Twilight hillside cottages and emblem of Jiva Resort Cherrapunjee in Sohra, Meghalaya"
+              className="w-full h-full object-cover object-center"
             />
           </div>
 

@@ -41,6 +41,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       { src: '/images/rooms/nonac-1.jpg', alt: 'Jiva Resort Cherrapunjee Non-AC Room interior view' },
       { src: '/images/rooms/nonac-2.jpg', alt: 'Jiva Resort Cherrapunjee Non-AC Room seating and bedding' },
       { src: '/images/rooms/nonac-3.jpg', alt: 'Jiva Resort Cherrapunjee Non-AC Room attached bathroom and detail' },
+      { src: '/assets/aistudio/IMG_612e389a-9d80-40db-8b03-589fbf83f3e0_d6fc722b.webp', alt: 'Jiva Resort Cherrapunjee wood-panelled room bed and bedside lamps' },
     ],
   },
   {
@@ -99,6 +100,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       { src: '/images/rooms/double-1.jpg', alt: 'Jiva Resort Cherrapunjee AC Double Room valley view bedroom' },
       { src: '/images/rooms/double-2.jpg', alt: 'Jiva Resort Cherrapunjee AC Double Room interior furnishings' },
       { src: '/images/rooms/double-3.jpg', alt: 'Jiva Resort Cherrapunjee AC Double Room bathroom and layout' },
+      { src: '/assets/aistudio/IMG_95e43724-9db3-4dd3-8a62-22d662c402af_92dc37e2.jpg', alt: 'Jiva Resort Cherrapunjee spacious valley view room with panoramic window' },
     ],
   },
   {
@@ -157,6 +159,8 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
       { src: '/images/rooms/suite-1.jpg', alt: 'Jiva Resort Cherrapunjee AC Suites Room private cottage bedroom' },
       { src: '/images/rooms/suite-2.jpg', alt: 'Jiva Resort Cherrapunjee AC Suites Room balcony and lounge' },
       { src: '/images/rooms/suite-3.jpg', alt: 'Jiva Resort Cherrapunjee AC Suites Room bath and interior' },
+      { src: '/assets/aistudio/IMG_ebc1fa76-4ee2-4051-89b8-e480ba9e046a_1bfabf8b.jpg', alt: 'Jiva Resort Cherrapunjee panoramic hill-view suite evening interior' },
+      { src: '/assets/aistudio/IMG_448a9b5c-afe3-4d66-bc01-c3d61b75f978_3a578ca9.jpg', alt: 'Jiva Resort Cherrapunjee panoramic hill-view suite daytime interior' },
     ],
   },
   {

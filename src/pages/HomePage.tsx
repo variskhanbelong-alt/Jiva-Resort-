@@ -79,9 +79,9 @@ export function HomePage() {
         <div className="absolute inset-0">
           <ResilientImage
             src={RESORT_INFO.heroImage}
-            alt="Jiva Resort Cherrapunjee surrounded by misty green hills of Sohra, Meghalaya"
+            alt="Aerial twilight view of Jiva Resort Cherrapunjee nestled against the hills of Sohra, Meghalaya"
             priority
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/55 to-slate-950/30" />
         </div>
@@ -313,11 +313,11 @@ export function HomePage() {
       <section className="py-14 sm:py-20 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 min-h-[280px]">
+            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 aspect-[16/10] lg:aspect-auto lg:min-h-[340px]">
               <ResilientImage
-                src={RESORT_INFO.poolImage}
-                alt="Outdoor swimming pool overlooking green hills at Jiva Resort Cherrapunjee"
-                className="w-full h-full lg:h-full object-cover"
+                src={RESORT_INFO.groundsImage}
+                alt="Illuminated garden courtyard, arched footbridge, and dining pavilion at twilight at Jiva Resort Cherrapunjee"
+                className="w-full h-full object-cover object-center"
               />
             </div>
 
@@ -455,7 +455,7 @@ export function HomePage() {
                 className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition-colors"
               >
                 <MessageCircle className="w-4 h-4" aria-hidden="true" />
-                <span>WhatsApp: {RESORT_INFO.whatsappDisplay}</span>
+                <span>Chat on WhatsApp</span>
               </a>
 
               <a
@@ -463,7 +463,7 @@ export function HomePage() {
                 className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold transition-colors"
               >
                 <Phone className="w-4 h-4" aria-hidden="true" />
-                <span>Call: {RESORT_INFO.phoneDisplay}</span>
+                <span>Front Desk: {RESORT_INFO.phoneDisplay}</span>
               </a>
 
               <div className="grid grid-cols-2 gap-3">

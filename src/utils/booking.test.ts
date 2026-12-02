@@ -82,13 +82,13 @@ test('buildBookingWhatsAppMessage and buildBookingWhatsAppUrl include all guest 
   assert.match(msg, /Valley view preferred/);
 
   const url = buildBookingWhatsAppUrl(input);
-  assert.ok(url.startsWith('https://wa.me/916207799112?text='));
+  assert.ok(url.startsWith('https://wa.me/918757307968?text='));
   assert.ok(decodeURIComponent(url).includes('Meera Nair'));
 });
 
 test('buildQuickRoomWhatsAppUrl includes room name and WhatsApp target', () => {
   const url = buildQuickRoomWhatsAppUrl('Non-AC Room', '2026-12-01', '2026-12-03', 2, 1);
-  assert.ok(url.startsWith('https://wa.me/916207799112?text='));
+  assert.ok(url.startsWith('https://wa.me/918757307968?text='));
   const decoded = decodeURIComponent(url);
   assert.ok(decoded.includes('Non-AC Room'));
   assert.ok(decoded.includes('2026-12-01'));

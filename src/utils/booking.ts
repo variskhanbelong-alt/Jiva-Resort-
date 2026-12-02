@@ -1,4 +1,4 @@
-export const RESORT_WHATSAPP_NUMBER = '916207799112';
+export const RESORT_WHATSAPP_NUMBER = '918757307968';
 export const RESORT_WHATSAPP_BASE_URL = `https://wa.me/${RESORT_WHATSAPP_NUMBER}`;
 
 export interface BookingEnquiryInput {

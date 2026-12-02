@@ -63,11 +63,11 @@ export function DiningPage() {
       <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 min-h-[260px]">
+            <div className="lg:col-span-6 rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] lg:aspect-auto lg:min-h-[340px]">
               <ResilientImage
                 src={RESORT_INFO.diningImage}
-                alt="Restaurant dining area overlooking green Sohra hills at Jiva Resort Cherrapunjee"
-                className="w-full h-full lg:h-full object-cover"
+                alt="Jiva Grill thatched dining pavilion and stone patio terrace at Jiva Resort Cherrapunjee"
+                className="w-full h-full object-cover object-center"
               />
             </div>
 
